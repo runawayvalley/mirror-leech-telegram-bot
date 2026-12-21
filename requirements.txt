@@ -1,4 +1,3 @@
-asyncio
 aiofiles
 aioshutil
 anytree
@@ -6,6 +5,7 @@ apscheduler
 aioaria2
 aioqbt
 cloudscraper
+cryptography
 dnspython
 fastapi
 feedparser
